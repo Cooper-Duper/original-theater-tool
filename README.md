@@ -1,0 +1,1 @@
+A rather hastily cobbled-together tool I made to help me manage the microphones and sound effects for my high school's theater productions. A rewrite with actual planning and features like a semi-decent UI as well as a better backend and scene editing system than Google Sheets is in the works, but still in the very early stages.

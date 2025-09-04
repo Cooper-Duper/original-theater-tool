@@ -1,0 +1,53 @@
+<!doctype html>
+<html>
+<head>
+<title>Sound Tracker</title>
+<script defer src="soundTracker.js"></script>
+<link rel="stylesheet" href="soundTracker.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" />
+</head>
+<body onload="load()">
+	<div id="newDataAlert">
+		<p>Scene information has changed. Would you like to update with the new data?</p>
+		<button id="updateDataButton" onClick="updateLocalData()">Update data</button>
+		<button onClick="dismissNotification()">Dismiss</button>
+	</div>
+<div>
+	<div id="left-split-container">
+		<div id="sceneChangeContainer">
+			<p id="sceneCounter" onload="updateScene()"></p>
+			<button onClick="prevScene()">Prev. Scene</button>
+			<button onClick="nextScene()">Next Scene</button>
+			</br>
+			<input type="text" id="jumpInput"></input>
+			<button onClick="jumpToScene()">Jump to</button>
+			<p id="jumpInputWarning"></p>
+		</div>
+		<div id="currentSceneInfoContainer">
+			<span class="currentSceneInfoLabel">Mics: </span>
+			<span id="currentMicsNeeded" class="currentSceneInfo"></span>
+		</br>
+			<span class="currentSceneInfoLabel">Start on: </span>
+			<span id="nextCue" class="currentSceneInfo"></span>
+		</br>
+			<span class="currentSceneInfoLabel">Next mics needed: </span>
+			<span id="nextMicsNeeded" class="currentSceneInfo"></span>
+		</br>
+			<span class="currentSceneInfoLabel">Current Effect: </span>
+			<span id="currentEffectName" class="currentSceneInfo"></span>
+		</br>
+			<span class="currentSceneInfoLabel">End effect on: </span>
+			<span id="effectEndCue" class="currentSceneInfo"></span>
+		</br>
+			<span class="currentSceneInfoLabel">Next effect: </span><span id="nextEffectName" class="currentSceneInfo"></span><span class="currentSceneInfoLabel" id="nextEffectLabelIn"> in </span><span id="nextEffectCountdown" class="currentSceneInfo"></span><span id="sceneScenesChanger" class="currentSceneInfoLabel"> scenes</span>
+
+		</div>
+		<div id="infoContainer">
+		</div>
+	</div>
+	<div id="divider"></div> <!--The vertical divider between the main info section and the effect container-->
+	<div id="effectButtonContainer">
+	</div>
+</div>
+</body>
+</html>

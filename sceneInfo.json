@@ -1,0 +1,28 @@
+{
+	"cast": [],
+	"mics": [],
+	"micSwaps":[
+		{
+			"scene": 2.6,
+			"adds": [],
+			"removes": [],
+			"micNum": 7
+		}
+	],
+	"scenes": [
+		{
+			"sceneNumber": 1,
+			"description": "alsdjf;lakdjf",
+			"cue": "ads;lkadsl;k",
+			"speakingMembers":"",
+			"micsNeeded":""
+		},
+		{
+			"sceneNumber": 1.01,
+			"description": "asdflk;j",
+			"cue": ";lkajsdf",
+			"speakingMembers":"",
+			"micsNeeded":""
+		}
+	]
+}
